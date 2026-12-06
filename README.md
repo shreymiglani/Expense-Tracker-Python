@@ -1,9 +1,3 @@
-# Expense-Tracker-Python
-A personal expense tracker built with Python, SQLite, and data visualization.
-Perfect 🚀 A **unique README.md** will make your project look professional and stand out on GitHub.
-Here’s a polished one for your **Personal Expense Tracker** (till Phase 3).
-
----
 
 # 💰 Personal Expense Tracker
 
@@ -114,4 +108,3 @@ This project is open-source under the **MIT License**.
 
 ---
 
-👉 Do you want me to also prepare a **Phase 4: Streamlit GUI Web App version** of this project? (would look super cool for your AIML society demo!)
